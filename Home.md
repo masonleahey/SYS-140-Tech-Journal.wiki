@@ -3,4 +3,28 @@ Here I will keep track of my Labs and Notes from SYS-140, Operating System Funda
 
 ## Week 1 (Configuring Virtual Machines):
 
+**Summary** - In this lab we configured our Windows and Linux VM's which we will use for the rest of the course. We got familiar with VMWare PRO, creating the VM's using the ISO files we have. We didn't do much once we started the VM's, but it was cool to setup the tools we'll be using for the rest of the year.
+
+### **Terms**  
+
+Ubuntu: The distribution of Linux we are using   
+
+Virtualization: Separating the hardware on one machine into multiple 'virtual' partitions, usually used to run multiple systems at once. (One big server -> 100 small ones, Desktop running one OS -> Same hardware split into any amount of systems, but always including the original)
+
+
+
+
+### **Required Tasks**
+
+Once we installed windows, we had to use command prompt to turn off our internet connection and bypass the Microsoft login (command used: OOBE\BYPASSNRO)
+
+Once Linux opened, we still had to install and create our accounts
+
+### **Problems**
+
+Thankfully I had no issues with this lab.
+
+
+             
+
 
