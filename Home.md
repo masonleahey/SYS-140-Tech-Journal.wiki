@@ -25,6 +25,19 @@ Once Linux opened, we still had to install and create our accounts
 Thankfully I had no issues with this lab.
 
 
-             
+## Week 2 (Configuring Virtual Machines):
+
+Terms:
+
+Logical Operations: And, Or, Nor, Nand, XOR
+
+And - both are true
+Or - one is true
+Not - flips every bit, doesn't require two inputs, it just flips whatever is given to it (dont rly understand)
+Nor - flipped results of or
+Nand - flipped results of and
+Xor (exclusive or) - Or, but if both signals are true, it returns false
+XNor (exclusive nor) - Nor, but returns true if both inputs are true
+
 
 
