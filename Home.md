@@ -44,13 +44,16 @@ XNor (exclusive nor) - Nor, but returns true if both inputs are true
 Questions:
 
 1. What must you do with data in order for a CPU to perform functions on it?
+
 It must get to the CPU's registers.
 
 2. Where does data go while the CPU is working on it?
+
 While being processed, the data will either sit in the registers or in cache.
 
 
 3. What are flags and what are they used for?
+
 Flags are single bits which determine whether the previous calculation resulted in a negative value, a value worth 0, or if there was an overflow. These flags assist in speeding up the decision making process.
 
 
